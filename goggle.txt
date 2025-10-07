@@ -1,0 +1,14 @@
+! name: Remove unwanted sites 
+! description: Rerank results to remove pages from common unwanted sites.  
+! public: false  
+! author: me
+! avatar: #008080  
+
+$discard,site=reddit.com  
+$discard,site=costar.com  
+$discard,site=apartments.com  
+$discard,site=loopnet.com  
+$discard,site=homes.com  
+$discard,site=land.com  
+$discard,site=bizbuysell.com  
+$discard,site=ten-x.com 
